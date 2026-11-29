@@ -1,0 +1,16 @@
+name: "Idea"
+description: "A suggestion for the website, its documentation or the project."
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: "The idea"
+      description: "What you would change or add, and who it would help."
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: "Why"
+      description: "The problem it solves. Link to anything that shows it."

@@ -1,0 +1,27 @@
+name: "Problem"
+description: "Something on the website or in its documentation is wrong, missing or does not work."
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Do not report a security vulnerability here.** Use "Report a security vulnerability" on the previous page, as the security policy describes.
+  - type: input
+    id: where
+    attributes:
+      label: "Where"
+      description: "The address of the page, or the name of the file."
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: "What is wrong"
+      description: "What you saw, and what you expected instead. If something on the site says a thing that is not true of KARNA OS, say what and why."
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: "Browser and device"
+      description: "Only if the problem is how the page looks or works."
