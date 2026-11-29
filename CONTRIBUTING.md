@@ -60,6 +60,7 @@ issue.
 | An app, its translations, or its names in its manifest | `apps` |
 | The site and its documentation pages | `website` |
 | A document of the project as a whole (this guide, the Code of Conduct, the security policy, how the project is run), the roadmap, the Makefile and scripts at the top, or the versions that work together | `karna` |
+| The organisation's profile page, or its copy of this guide, the Code of Conduct or the security policy (change the copy in `karna` with it) | `.github` (the folder `org/`) |
 
 A pull request goes to the repository that holds the files it changes. A
 change that needs files in more than one of them is made as
