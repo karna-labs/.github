@@ -47,6 +47,11 @@ Everything below runs in QEMU, on an Apple Silicon Mac or a Linux host.
   limits on its memory and processor time.
 - Signed app packages, installed, updated and removed on a running device,
   and installed from the Downloads folder in the Apps app.
+- Signed system updates, written to the other of two system slots and
+  rolled back if they do not come up, applied by a developer command.
+- A boot stage that starts only a system whose seal is good; the kernel
+  then checks every block as it is read. Nothing checks the kernel and the
+  boot stage yet.
 - An on-device assistant that carries out commands in all 23 languages.
 - The interface in 23 languages, with a keyboard for each of their 15
   scripts. Only English and Kannada have been reviewed; the other 21 are
@@ -69,7 +74,8 @@ Everything below runs in QEMU, on an Apple Silicon Mac or a Linux host.
 **Later: a phone and a store.** A reference phone with good mainline Linux
 support, calls and messages, a camera, an app store, system updates over the
 network (signed updates with rollback already work, applied by hand),
-verified boot, and a security audit. All planned.
+verified boot from the hardware up (the boot stage already verifies the
+system it starts), and a security audit. All planned.
 
 The [roadmap](https://karna-labs.github.io/website/docs/roadmap/) and
 [the developer ecosystem](https://karna-labs.github.io/website/docs/ecosystem/)

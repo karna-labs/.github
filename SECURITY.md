@@ -75,6 +75,8 @@ them is a vulnerability.
 | The bus and its permission checks | `core/services/karna-bus` | A call delivered to a service although the caller lacks the permission; a client taken for another identity; a client answering for a service it did not register; one client able to stall the broker or other clients. |
 | The app manager and confinement | `core/services/karna-apps` (`src/confine/`, `src/launch.rs`, `src/grants.rs`) | An app that sees another app's data or code, shared files, settings or the PIN file; that sees or signals processes outside its own; that reaches the network without holding `network`; that gains a privilege; that makes one of the system calls the filter is documented to refuse; that holds a permission the person did not approve. |
 | Package verification | `core/services/karna-pkg`, `core/services/karna-apps/src/install.rs` | A package installed although no trusted key signed it; a changed package that still verifies; a path in a package that writes outside the app's own directory; an install that takes over another app's directory or identity. |
+| The boot stage and the seal | `core/services/karna-boot`, `core/services/karna-init/src/slots.rs` | A system started although its seal is not signed with the sealing key; a changed block of the running system that is still accepted when it is read from the disk; a slot on trial that is started more often than its tries although the boot record could be written. |
+| System updates | `core/services/karna-pkg` (`src/system_update.rs`, `src/bin/karna-update.rs`) | An update applied although no update key signed it, or although it is not newer; an update that writes to the running slot; an update that leaves a half-written slot marked to be started. |
 | The screen lock | `core/services/karna-system` | Unlocking, or changing or removing the PIN, without knowing it; getting around the wait after wrong PINs; the PIN written to a log or stored in a recoverable form other than the documented hash; anything of the person's shown while the screen is locked. |
 | The storage service's paths and tokens | `core/services/karna-files` | A path that leads out of the shared root; a symbolic link that is followed; a token used by an app other than the one it was made for, or for another file or another mode; a file handed to an app the person did not choose it for. |
 | The assistant's action checks | `core/services/karna-assistant` | The model's output causing an action outside the documented ones; an action carried out without passing the bus's permission check; an app using the assistant without `assistant.use`, reaching the engine directly, or reading another app's conversation. |
@@ -101,8 +103,12 @@ welcome as ordinary issues.
   for the developer's key. Root passes every permission check on the bus,
   can read every file and can delete the PIN file. Every image the
   project builds today is a development image.
-- **No verified boot.** The system partition is mounted read-only, but
-  nothing checks it when the device starts.
+- **Verified boot starts at the boot stage.** The boot stage starts only a
+  system whose seal is signed with the sealing key, and the kernel checks
+  every block of it as it is read. Nothing checks the kernel, its command
+  line, the boot stage and the key it holds: in the emulator the host
+  supplies them. An older sealed system can be put back by whoever can write the disks, and every
+  image trusts the development sealing key of the checkout that built it.
 - **System updates are applied by hand.** A signed system update is
   written to the slot that is not running, and the device falls back to the
   previous system when the new one does not come up. But updates are
@@ -161,3 +167,5 @@ permissions, the screen lock and the storage service;
 before it installs a package; and
 `core/docs/assistant.md` how the assistant is kept
 from acting outside its limits.
+`core/docs/updates.md` describes the system slots, system
+updates and verified boot.
