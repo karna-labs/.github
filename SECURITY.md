@@ -103,8 +103,11 @@ welcome as ordinary issues.
   project builds today is a development image.
 - **No verified boot.** The system partition is mounted read-only, but
   nothing checks it when the device starts.
-- **No signed system updates.** There is no way to deliver an update to the
-  system itself.
+- **No signed system updates.** The device has two system slots and falls
+  back to the previous one when a slot does not come up, but a slot is put
+  on trial by hand: there is no way yet to deliver a signed update to the
+  system itself. The kernel and the boot stage that chooses the slot are
+  outside the slots.
 - **No disk encryption.** Data on the device, shared files included, is not
   encrypted. The screen lock keeps a person out of the interface and does
   nothing else: whoever can read the storage reads everything without the
