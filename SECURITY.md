@@ -129,8 +129,10 @@ welcome as ordinary issues.
   apps (`in.karna.apps list`).
 - **Packages**: any trusted key can sign an update to any app; a development image trusts the
   developer key of the machine that built it.
-- **Permissions are approved after installing**, in the Apps app. An app is
-  not yet asked at the moment it first needs one. `files.read` and
+- **Permissions are approved after installing**: in the Apps app, or when
+  an app asks at the moment it needs one. A prompt is drawn by the Apps app
+  over the app that asked, which keeps running underneath, and the interim
+  compositor does not stop that app from drawing over it. `files.read` and
   `files.write` cover every shared file.
 - **The bus has no time limit on calls**: a service that never answers
   leaves its caller waiting.
