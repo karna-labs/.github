@@ -103,11 +103,13 @@ welcome as ordinary issues.
   project builds today is a development image.
 - **No verified boot.** The system partition is mounted read-only, but
   nothing checks it when the device starts.
-- **No signed system updates.** The device has two system slots and falls
-  back to the previous one when a slot does not come up, but a slot is put
-  on trial by hand: there is no way yet to deliver a signed update to the
-  system itself. The kernel and the boot stage that chooses the slot are
-  outside the slots.
+- **System updates are applied by hand.** A signed system update is
+  written to the slot that is not running, and the device falls back to the
+  previous system when the new one does not come up. But updates are
+  applied by root with a developer command, nothing delivers them over the
+  network, and every image trusts the development update key of the
+  checkout that built it. The kernel and the boot stage that chooses the
+  slot are outside the slots and are not updated.
 - **No disk encryption.** Data on the device, shared files included, is not
   encrypted. The screen lock keeps a person out of the interface and does
   nothing else: whoever can read the storage reads everything without the

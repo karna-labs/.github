@@ -67,9 +67,9 @@ Everything below runs in QEMU, on an Apple Silicon Mac or a Linux host.
   it).
 
 **Later: a phone and a store.** A reference phone with good mainline Linux
-support, calls and messages, a camera, an app store, signed system updates
-(the two system slots with rollback underneath them work), verified boot, and
-a security audit. All planned.
+support, calls and messages, a camera, an app store, system updates over the
+network (signed updates with rollback already work, applied by hand),
+verified boot, and a security audit. All planned.
 
 The [roadmap](https://karna-labs.github.io/website/docs/roadmap/) and
 [the developer ecosystem](https://karna-labs.github.io/website/docs/ecosystem/)
