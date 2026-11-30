@@ -1,7 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="brand/labs/logo-dark.svg">
-  <img alt="KARNA Labs" src="brand/labs/logo-light.svg" height="56">
-</picture>
+<img src="brand/labs/icon.svg" width="72" height="72" alt="KARNA Labs">
 
 # .github
 

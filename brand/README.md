@@ -1,11 +1,6 @@
 # The KARNA logo
 
-<p>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="labs/logo-dark.svg">
-    <img alt="KARNA Labs" src="labs/logo-light.svg" height="64">
-  </picture>
-</p>
+<img src="labs/icon.svg" width="96" height="96" alt="KARNA Labs">
 
 ## The mark
 
@@ -62,13 +57,13 @@ Besides:
 - `web/`: the website's favicon, app icons and link preview, rendered from
   the KARNA OS tile.
 
-In a README, show the logo for the reader's colour scheme:
+In a README on GitHub, use the tile (`icon.svg`) above the heading. It reads
+on both of GitHub's themes. A `logo-dark.svg` or `logo-light.svg` chosen
+with `prefers-color-scheme` follows the reader's system setting, not their
+GitHub theme, so it can land on the wrong ground:
 
 ```html
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="logo-dark.svg">
-  <img alt="KARNA OS" src="logo-light.svg" height="56">
-</picture>
+<img src="icon.svg" width="72" height="72" alt="KARNA OS">
 ```
 
 ## Colours
