@@ -1,6 +1,6 @@
 # The KARNA logo
 
-<img src="labs/icon.svg" width="96" height="96" alt="KARNA Labs">
+<img src="labs/icon-3d-512.png" width="128" height="128" alt="KARNA Labs">
 
 ## The mark
 
@@ -16,24 +16,28 @@ On a tile, the mark stands above the sea at sunset: a band of Ink Black
 under a curved horizon lit along its edge, the sun's path on the water, and
 the sun's glow behind the mark.
 
-## One family
+## One family, a K for each
 
-Everything KARNA Labs builds uses the same K and the same sun. Each product
-cuts a figure of its own out of the sun, and its tile takes one colour of
-the palette.
+The flat K above is the logo. Each product also has a K of its own in 3D:
+the same stem, sun and rays, made of a different material, on a tile lit
+by one colour of the palette.
 
-| | Product | Figure in the sun | State |
-|---|---|---|---|
-| <img src="labs/icon.svg" width="48" alt=""> | **KARNA Labs**, the organisation | the whole sun | |
-| <img src="os/icon.svg" width="48" alt=""> | **KARNA OS**, the operating system (`karna`) | the horizon: the sun rising | |
-| <img src="core/icon.svg" width="48" alt=""> | **KARNA Core**, the core of the system (`core`) | a ring around a core | |
-| <img src="apps/icon.svg" width="48" alt=""> | **KARNA Apps**, the apps (`apps`) | four tiles | |
-| <img src="website/icon.svg" width="48" alt=""> | **KARNA Website**, the website (`website`) | a globe | |
-| <img src="tools/icon.svg" width="48" alt=""> | **KARNA Tools**, the `karna` command-line tool (`tools`) | a prompt | Planned |
-| <img src="ide/icon.svg" width="48" alt=""> | **KARNA IDE** (`ide`) | code brackets | Planned |
+| | Product | Its K | Tile | State |
+|---|---|---|---|---|
+| <img src="labs/icon-3d-512.png" width="64" alt=""> | **KARNA Labs**, the organisation | polished gold | Golden Orange | |
+| <img src="os/icon-3d-512.png" width="64" alt=""> | **KARNA OS** (`karna`) | glazed ceramic in Wheat, over the sea at sunset | Dark Teal | |
+| <img src="core/icon-3d-512.png" width="64" alt=""> | **KARNA Core** (`core`) | obsidian, with molten light along each stroke | Oxidized Iron | |
+| <img src="apps/icon-3d-512.png" width="64" alt=""> | **KARNA Apps** (`apps`) | blocks, each one an app | Dark Cyan | |
+| <img src="website/icon-3d-512.png" width="64" alt=""> | **KARNA Website** (`website`) | a wireframe of light around glass | Burnt Caramel | |
+| <img src="tools/icon-3d-512.png" width="64" alt=""> | **KARNA Tools**, the `karna` command-line tool (`tools`) | riveted steel, its sun a gear | Rusty Spice | Planned |
+| <img src="ide/icon-3d-512.png" width="64" alt=""> | **KARNA IDE** (`ide`) | neon tubes | Brown Red | Planned |
 
-The marks of the two planned products are drawn so that the family is
-complete. The products themselves do not exist yet.
+The two planned products' K are drawn so that the family is complete. The
+products themselves do not exist yet.
+
+The flat drawings (`icon.svg`, `logo-*.svg`, `mark-*.svg`) also exist for
+each product, cutting a figure of its own out of the sun, for places where
+a picture in 3D is too small to read or an SVG is needed.
 
 ## Files
 
@@ -41,7 +45,9 @@ Each product has a folder of its own with the same files:
 
 | File | What it is | Use it |
 |---|---|---|
-| `icon.svg`, `icon-512.png` | The mark on its tile, rounded | App icons, avatars, cards |
+| `icon-3d-1024.png`, `icon-3d-512.png` | The product's K in 3D on its tile, rounded | README headers, cards, app icons |
+| `emblem-3d-1024.png` | The product's K in 3D alone, on a transparent ground | Slides, posters |
+| `icon.svg`, `icon-512.png` | The flat mark on its tile, rounded | Small sizes, favicons |
 | `icon-square.svg` | The tile filling its square | Where the platform rounds the corners itself |
 | `icon-maskable.svg` | The tile filling its square, the mark inside the middle 80 per cent | Maskable web-app icons |
 | `logo-dark.svg` | The mark, "KARNA" and the product's name, for dark grounds | README headers, slides |
@@ -51,20 +57,21 @@ Each product has a folder of its own with the same files:
 
 Besides:
 
-- `labs/avatar.svg` and `labs/avatar-500.png`: the organisation's avatar
-  on GitHub.
+- `labs/avatar-3d-500.png`: the organisation's avatar on GitHub, the
+  gold K filling its square. `labs/avatar.svg` and `labs/avatar-500.png`
+  are the flat version.
 - `wordmark-dark.svg` and `wordmark-light.svg`: the plain mark and
   "KARNA", where the product is clear from the context.
 - `web/`: the website's favicon, app icons and link preview, rendered from
   the KARNA OS tile.
 
-In a README on GitHub, use the tile (`icon.svg`) above the heading. It reads
-on both of GitHub's themes. A `logo-dark.svg` or `logo-light.svg` chosen
+In a README on GitHub, use the 3D tile (`icon-3d-512.png`) above the
+heading. It reads on both of GitHub's themes. A `logo-dark.svg` or `logo-light.svg` chosen
 with `prefers-color-scheme` follows the reader's system setting, not their
 GitHub theme, so it can land on the wrong ground:
 
 ```html
-<img src="icon.svg" width="72" height="72" alt="KARNA OS">
+<img src="icon-3d-512.png" width="96" height="96" alt="KARNA OS">
 ```
 
 ## Colours
@@ -116,13 +123,15 @@ the logo.
 ## Drawing and rendering
 
 The SVG files are drawn by `make-brand.mjs`; nothing is drawn by hand. The
-PNG files are rendered from them by `render.mjs` with Google Chrome in
-headless mode.
+flat PNG files are rendered from them by `render.mjs`, and the 3D K by
+`render-3d.mjs` from the three.js scene in `3d/icon.mjs`, both with Google
+Chrome in headless mode (software WebGL, so no graphics card is needed).
 
 ```bash
 npm install
 PLEX_DIR=/path/to/ibm-plex-sans/files npm run draw
 PLEX_DIR=/path/to/ibm-plex-sans/files npm run render
+npm run render-3d
 ```
 
 `PLEX_DIR` is a folder holding the IBM Plex Sans files named

@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/labs/icon.svg" width="72" height="72" alt="KARNA Labs">
+<img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/labs/icon-3d-512.png" width="96" height="96" alt="KARNA Labs">
 
 # KARNA Labs
 
@@ -18,9 +18,9 @@ on a phone, and it is not ready for public use.
 
 ## Repositories
 
-<img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/labs/icon.svg" width="44" alt="KARNA Labs" title="KARNA Labs"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/os/icon.svg" width="44" alt="KARNA OS" title="KARNA OS"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/core/icon.svg" width="44" alt="KARNA Core" title="KARNA Core"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/apps/icon.svg" width="44" alt="KARNA Apps" title="KARNA Apps"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/website/icon.svg" width="44" alt="KARNA Website" title="KARNA Website"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/tools/icon.svg" width="44" alt="KARNA Tools (planned)" title="KARNA Tools (planned)"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/ide/icon.svg" width="44" alt="KARNA IDE (planned)" title="KARNA IDE (planned)">
+<img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/labs/icon-3d-512.png" width="56" alt="KARNA Labs" title="KARNA Labs"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/os/icon-3d-512.png" width="56" alt="KARNA OS" title="KARNA OS"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/core/icon-3d-512.png" width="56" alt="KARNA Core" title="KARNA Core"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/apps/icon-3d-512.png" width="56" alt="KARNA Apps" title="KARNA Apps"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/website/icon-3d-512.png" width="56" alt="KARNA Website" title="KARNA Website"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/tools/icon-3d-512.png" width="56" alt="KARNA Tools (planned)" title="KARNA Tools (planned)"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/ide/icon-3d-512.png" width="56" alt="KARNA IDE (planned)" title="KARNA IDE (planned)">
 
-One K, one sun: each product of the family cuts its own figure out of the sun. The [brand kit](https://github.com/karna-labs/.github/tree/main/brand) has every file.
+One K, one sun, a different material for each: gold for KARNA Labs, glazed ceramic for KARNA OS, obsidian for the core, blocks for the apps, a wireframe of light for the website, steel for the tools and neon for the IDE. The [brand kit](https://github.com/karna-labs/.github/tree/main/brand) has every file.
 
 
 | Repository | What it holds | State |

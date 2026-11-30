@@ -6,9 +6,11 @@
   "license": "Apache-2.0",
   "scripts": {
     "draw": "node make-brand.mjs . ${PLEX_DIR:-../../website/node_modules/@fontsource/ibm-plex-sans/files}",
-    "render": "node render.mjs . ${PLEX_DIR:-../../website/node_modules/@fontsource/ibm-plex-sans/files}"
+    "render": "node render.mjs . ${PLEX_DIR:-../../website/node_modules/@fontsource/ibm-plex-sans/files}",
+    "render-3d": "node render-3d.mjs"
   },
   "dependencies": {
-    "opentype.js": "1.3.4"
+    "opentype.js": "1.3.4",
+    "three": "0.187.0"
   }
 }

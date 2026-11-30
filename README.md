@@ -1,4 +1,4 @@
-<img src="brand/labs/icon.svg" width="72" height="72" alt="KARNA Labs">
+<img src="brand/labs/icon-3d-512.png" width="96" height="96" alt="KARNA Labs">
 
 # .github
 
