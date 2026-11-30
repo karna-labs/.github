@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/karna-labs/.github/main/brand/labs/logo-dark.svg">
+  <img alt="KARNA Labs" src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/labs/logo-light.svg" height="56">
+</picture>
+
 # KARNA Labs
 
 KARNA Labs builds **KARNA OS**: an operating system for phones, built on the
@@ -15,6 +20,11 @@ on a phone, and it is not ready for public use.
 · **Licence:** Apache License 2.0
 
 ## Repositories
+
+<img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/labs/icon.svg" width="44" alt="KARNA Labs" title="KARNA Labs"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/os/icon.svg" width="44" alt="KARNA OS" title="KARNA OS"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/core/icon.svg" width="44" alt="KARNA Core" title="KARNA Core"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/apps/icon.svg" width="44" alt="KARNA Apps" title="KARNA Apps"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/website/icon.svg" width="44" alt="KARNA Website" title="KARNA Website"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/tools/icon.svg" width="44" alt="KARNA Tools (planned)" title="KARNA Tools (planned)"> <img src="https://raw.githubusercontent.com/karna-labs/.github/main/brand/ide/icon.svg" width="44" alt="KARNA IDE (planned)" title="KARNA IDE (planned)">
+
+One K, one sun: each product of the family cuts its own figure out of the sun. The [brand kit](https://github.com/karna-labs/.github/tree/main/brand) has every file.
+
 
 | Repository | What it holds | State |
 |---|---|---|

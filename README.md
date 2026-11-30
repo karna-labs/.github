@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/labs/logo-dark.svg">
+  <img alt="KARNA Labs" src="brand/labs/logo-light.svg" height="56">
+</picture>
+
 # .github
 
 The organisation profile of KARNA Labs and the files that every repository
@@ -10,6 +15,7 @@ of the organisation shares.
 | [`CODE_OF_CONDUCT.md`](CODE_OF_CONDUCT.md) | The Contributor Covenant 2.1, and how to report a breach. |
 | [`CONTRIBUTING.md`](CONTRIBUTING.md) | How to contribute to KARNA OS. |
 | [`SUPPORT.md`](SUPPORT.md) | Where to ask for help. |
+| [`brand/`](brand) | The KARNA logo family: every product's mark, tile and logo, and how they are drawn. |
 | [`.github/ISSUE_TEMPLATE/`](.github/ISSUE_TEMPLATE) | The issue forms of every repository that has none of its own. |
 
 GitHub uses a file here for a repository of the organisation that has no

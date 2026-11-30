@@ -1,0 +1,65 @@
+{
+  "labs": {
+    "name": "Labs",
+    "title": "KARNA Labs",
+    "tile": [
+      "#24213A",
+      "#0B0B0D"
+    ],
+    "about": "The organisation"
+  },
+  "os": {
+    "name": "OS",
+    "title": "KARNA OS",
+    "tile": [
+      "#3B2560",
+      "#120E24"
+    ],
+    "about": "The operating system"
+  },
+  "core": {
+    "name": "Core",
+    "title": "KARNA Core",
+    "tile": [
+      "#5A2416",
+      "#1C0C08"
+    ],
+    "about": "The core of the system"
+  },
+  "apps": {
+    "name": "Apps",
+    "title": "KARNA Apps",
+    "tile": [
+      "#0F4A44",
+      "#06201E"
+    ],
+    "about": "The apps"
+  },
+  "website": {
+    "name": "Website",
+    "title": "KARNA Website",
+    "tile": [
+      "#123B6B",
+      "#081629"
+    ],
+    "about": "The website"
+  },
+  "ide": {
+    "name": "IDE",
+    "title": "KARNA IDE",
+    "tile": [
+      "#4A1E5E",
+      "#170A22"
+    ],
+    "about": "The IDE (planned)"
+  },
+  "tools": {
+    "name": "Tools",
+    "title": "KARNA Tools",
+    "tile": [
+      "#2F4416",
+      "#0F1707"
+    ],
+    "about": "The command-line tool (planned)"
+  }
+}
