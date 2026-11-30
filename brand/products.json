@@ -3,8 +3,8 @@
     "name": "Labs",
     "title": "KARNA Labs",
     "tile": [
-      "#24213A",
-      "#0B0B0D"
+      "#0A2A35",
+      "#001219"
     ],
     "about": "The organisation"
   },
@@ -12,8 +12,8 @@
     "name": "OS",
     "title": "KARNA OS",
     "tile": [
-      "#3B2560",
-      "#120E24"
+      "#005F73",
+      "#001219"
     ],
     "about": "The operating system"
   },
@@ -21,8 +21,8 @@
     "name": "Core",
     "title": "KARNA Core",
     "tile": [
-      "#5A2416",
-      "#1C0C08"
+      "#AE2012",
+      "#2A0806"
     ],
     "about": "The core of the system"
   },
@@ -30,8 +30,8 @@
     "name": "Apps",
     "title": "KARNA Apps",
     "tile": [
-      "#0F4A44",
-      "#06201E"
+      "#0A9396",
+      "#002A30"
     ],
     "about": "The apps"
   },
@@ -39,27 +39,27 @@
     "name": "Website",
     "title": "KARNA Website",
     "tile": [
-      "#123B6B",
-      "#081629"
+      "#CA6702",
+      "#3A1A00"
     ],
     "about": "The website"
-  },
-  "ide": {
-    "name": "IDE",
-    "title": "KARNA IDE",
-    "tile": [
-      "#4A1E5E",
-      "#170A22"
-    ],
-    "about": "The IDE (planned)"
   },
   "tools": {
     "name": "Tools",
     "title": "KARNA Tools",
     "tile": [
-      "#2F4416",
-      "#0F1707"
+      "#BB3E03",
+      "#330F00"
     ],
     "about": "The command-line tool (planned)"
+  },
+  "ide": {
+    "name": "IDE",
+    "title": "KARNA IDE",
+    "tile": [
+      "#9B2226",
+      "#26070A"
+    ],
+    "about": "The IDE (planned)"
   }
 }

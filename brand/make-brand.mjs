@@ -25,24 +25,30 @@ const n = (v) => String(Math.round(v * 100) / 100)
 // ---------------------------------------------------------------------------
 // Colours
 
+// The Ocean Sunset palette: midnight blues and sunlit gold meet fiery
+// oranges. Ink Black #001219, Dark Teal #005f73, Dark Cyan #0a9396, Pearl
+// Aqua #94d2bd, Wheat #e9d8a6, Golden Orange #ee9b00, Burnt Caramel
+// #ca6702, Rusty Spice #bb3e03, Oxidized Iron #ae2012, Brown Red #9b2226.
 const C = {
-  light: '#EDE9E0', // the K on dark grounds
-  ink: '#15141B', // the K on light grounds
-  sunTop: '#FFD45C',
-  sunBottom: '#F0862A',
-  amber: '#F2A73B',
-  amberOnLight: '#B8650F',
+  light: '#E9D8A6', // Wheat: the K on dark grounds
+  ink: '#001219', // Ink Black: the K on light grounds
+  sunTop: '#EE9B00', // Golden Orange
+  sunBottom: '#BB3E03', // Rusty Spice
+  amber: '#EE9B00', // Golden Orange: the product's name, the glow, the horizon
+  amberOnLight: '#BB3E03', // Rusty Spice: the product's name on light grounds
+  sea: '#94D2BD', // Pearl Aqua
 }
 
-// Each product is an hour of the same sky: the colour of its tile.
+// Each product takes one colour of the palette for its tile, deepening
+// towards Ink Black.
 export const PRODUCTS = {
-  labs: { name: 'Labs', title: 'KARNA Labs', tile: ['#24213A', '#0B0B0D'], about: 'The organisation' },
-  os: { name: 'OS', title: 'KARNA OS', tile: ['#3B2560', '#120E24'], about: 'The operating system' },
-  core: { name: 'Core', title: 'KARNA Core', tile: ['#5A2416', '#1C0C08'], about: 'The core of the system' },
-  apps: { name: 'Apps', title: 'KARNA Apps', tile: ['#0F4A44', '#06201E'], about: 'The apps' },
-  website: { name: 'Website', title: 'KARNA Website', tile: ['#123B6B', '#081629'], about: 'The website' },
-  ide: { name: 'IDE', title: 'KARNA IDE', tile: ['#4A1E5E', '#170A22'], about: 'The IDE (planned)' },
-  tools: { name: 'Tools', title: 'KARNA Tools', tile: ['#2F4416', '#0F1707'], about: 'The command-line tool (planned)' },
+  labs: { name: 'Labs', title: 'KARNA Labs', tile: ['#0A2A35', '#001219'], about: 'The organisation' },
+  os: { name: 'OS', title: 'KARNA OS', tile: ['#005F73', '#001219'], about: 'The operating system' },
+  core: { name: 'Core', title: 'KARNA Core', tile: ['#AE2012', '#2A0806'], about: 'The core of the system' },
+  apps: { name: 'Apps', title: 'KARNA Apps', tile: ['#0A9396', '#002A30'], about: 'The apps' },
+  website: { name: 'Website', title: 'KARNA Website', tile: ['#CA6702', '#3A1A00'], about: 'The website' },
+  tools: { name: 'Tools', title: 'KARNA Tools', tile: ['#BB3E03', '#330F00'], about: 'The command-line tool (planned)' },
+  ide: { name: 'IDE', title: 'KARNA IDE', tile: ['#9B2226', '#26070A'], about: 'The IDE (planned)' },
 }
 
 // ---------------------------------------------------------------------------
@@ -85,7 +91,7 @@ function cutout(product) {
 
 let uid = 0
 /** The mark's drawing (no root element), for a K of the given colour. */
-function markBody(product, kColor) {
+function markBody(product, kColor, { ring = false } = {}) {
   const id = `k${++uid}`
   const cut = cutout(product)
   const mask = cut
@@ -95,6 +101,8 @@ function markBody(product, kColor) {
     `<defs><linearGradient id="${id}s" x1="${n(SUN.cx - SUN.r)}" y1="${n(SUN.cy - SUN.r)}" x2="${n(SUN.cx + SUN.r)}" y2="${n(SUN.cy + SUN.r)}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${C.sunTop}"/><stop offset="1" stop-color="${C.sunBottom}"/></linearGradient>${mask}</defs>`,
     `<rect x="${STEM.x}" y="${STEM.y}" width="${STEM.w}" height="${STEM.h}" rx="${STEM.w / 2}" fill="${kColor}"/>`,
     `<path d="${armPath(-1)}${armPath(1)}" stroke="${kColor}" stroke-width="${ARM.width}" stroke-linecap="round"/>`,
+    // On a tile, a ring of Ink Black parts the sun from a warm tile.
+    ring ? `<circle cx="${SUN.cx}" cy="${SUN.cy}" r="${n(SUN.r + 1.1)}" fill="#001219" fill-opacity=".7"/>` : '',
     `<circle cx="${SUN.cx}" cy="${SUN.cy}" r="${SUN.r}" fill="url(#${id}s)"${mask ? ` mask="url(#${id}m)"` : ''}/>`,
   ].join('')
 }
@@ -113,10 +121,10 @@ function tile(product, { radius = 15, scale = 0.74, horizon = true } = {}) {
   const [top, bottom] = PRODUCTS[product].tile
   const id = `t${++uid}`
   const off = (64 - 64 * scale) / 2
-  // The ground of the Udaya design: a band of earth below a curved horizon,
-  // lit along its edge by the sun.
+  // The sea below a curved horizon, lit along its edge by the sun, with the
+  // sun's path on the water.
   const ground = horizon
-    ? `<path d="M-4 60Q32 47 68 60V68H-4Z" fill="#000" fill-opacity=".38"/><path d="M-4 60Q32 47 68 60" stroke="${C.amber}" stroke-opacity=".7" stroke-width="1.1"/>`
+    ? `<path d="M-4 60Q32 47 68 60V68H-4Z" fill="#001219" fill-opacity=".55"/><path d="M-4 60Q32 47 68 60" stroke="${C.amber}" stroke-opacity=".8" stroke-width="1.1"/><path d="M26 58.2H38M28.5 61H35.5M30.5 63.6H33.5" stroke="${C.amber}" stroke-opacity=".55" stroke-width=".9" stroke-linecap="round"/>`
     : ''
   // The sun's glow, behind the mark.
   const gx = off + SUN.cx * scale
@@ -127,7 +135,7 @@ function tile(product, { radius = 15, scale = 0.74, horizon = true } = {}) {
     64,
     `<defs><linearGradient id="${id}" x1="0" y1="0" x2="64" y2="64" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${top}"/><stop offset="1" stop-color="${bottom}"/></linearGradient><clipPath id="${id}c"><rect width="64" height="64" rx="${radius}"/></clipPath>${glow}</defs>` +
       `<g clip-path="url(#${id}c)"><rect width="64" height="64" fill="url(#${id})"/><rect width="64" height="64" fill="url(#${id}g)"/>${ground}</g>` +
-      `<g transform="translate(${n(off)} ${n(off - 1.5)}) scale(${scale})">${markBody(product, C.light)}</g>`,
+      `<g transform="translate(${n(off)} ${n(off - 1.5)}) scale(${scale})">${markBody(product, C.light, { ring: true })}</g>`,
     PRODUCTS[product].title,
   )
 }

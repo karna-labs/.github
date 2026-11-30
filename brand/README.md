@@ -12,14 +12,15 @@ the Udaya design, is built from the same images: a sky, a sun and the
 ground. On the device the sun is the assistant. In the mark the sun is the
 joint that holds the letter together.
 
-On a tile, the mark stands on the ground of the Udaya design (a dark band
-under a curved horizon, lit along its edge) with the sun's glow behind it.
+On a tile, the mark stands above the sea at sunset: a band of Ink Black
+under a curved horizon lit along its edge, the sun's path on the water, and
+the sun's glow behind the mark.
 
 ## One family
 
 Everything KARNA Labs builds uses the same K and the same sun. Each product
-cuts a figure of its own out of the sun, and its tile takes a colour of the
-sky at a different hour.
+cuts a figure of its own out of the sun, and its tile takes one colour of
+the palette.
 
 | | Product | Figure in the sun | State |
 |---|---|---|---|
@@ -68,25 +69,34 @@ GitHub theme, so it can land on the wrong ground:
 
 ## Colours
 
-| | Colour | Hex |
-|---|---|---|
-| The K on dark grounds | warm white | `#EDE9E0` |
-| The K on light grounds | ink | `#15141B` |
-| The sun | gradient from top left to bottom right | `#FFD45C` to `#F0862A` |
-| The product's name, on dark grounds | amber | `#F2A73B` |
-| The product's name, on light grounds | deep amber | `#B8650F` |
+The palette is **Ocean Sunset**: midnight blues and sunlit gold meet fiery
+oranges.
 
-Each tile is a gradient from its top left to its bottom right:
+| Name | Hex | Used for |
+|---|---|---|
+| Ink Black | `#001219` | The K on light grounds; the sea; the depth of every tile |
+| Dark Teal | `#005F73` | The KARNA OS tile |
+| Dark Cyan | `#0A9396` | The KARNA Apps tile |
+| Pearl Aqua | `#94D2BD` | Secondary text and links on the website |
+| Wheat | `#E9D8A6` | The K on dark grounds; text on the website |
+| Golden Orange | `#EE9B00` | The top of the sun, its glow, the horizon, the product's name on dark grounds |
+| Burnt Caramel | `#CA6702` | The KARNA Website tile |
+| Rusty Spice | `#BB3E03` | The bottom of the sun; the KARNA Tools tile; the product's name on light grounds |
+| Oxidized Iron | `#AE2012` | The KARNA Core tile |
+| Brown Red | `#9B2226` | The KARNA IDE tile |
+
+Each tile is a gradient from its colour at the top left to a deep shade of
+it at the bottom right:
 
 | Product | Hex |
 |---|---|
-| Labs | `#24213A` to `#0B0B0D` |
-| OS | `#3B2560` to `#120E24` |
-| Core | `#5A2416` to `#1C0C08` |
-| Apps | `#0F4A44` to `#06201E` |
-| Website | `#123B6B` to `#081629` |
-| Tools | `#2F4416` to `#0F1707` |
-| IDE | `#4A1E5E` to `#170A22` |
+| Labs | `#0A2A35` to `#001219` |
+| OS | `#005F73` to `#001219` |
+| Core | `#AE2012` to `#2A0806` |
+| Apps | `#0A9396` to `#002A30` |
+| Website | `#CA6702` to `#3A1A00` |
+| Tools | `#BB3E03` to `#330F00` |
+| IDE | `#9B2226` to `#26070A` |
 
 ## Using the mark
 

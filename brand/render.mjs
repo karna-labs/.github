@@ -64,12 +64,12 @@ shoot(
 @font-face{font-family:Plex;font-weight:400;src:url(${font(400)})}
 @font-face{font-family:Plex;font-weight:500;src:url(${font(500)})}
 html,body{margin:0}
-body{width:1200px;height:630px;overflow:hidden;position:relative;font-family:Plex;color:#EDE9E0;
-background:radial-gradient(circle at 86% 18%,rgba(242,167,59,.30),rgba(242,167,59,.08) 26%,transparent 48%),linear-gradient(160deg,#1C1830 0%,#0B0B0D 62%)}
-.ground{position:absolute;left:-80px;right:-80px;top:520px;height:400px;border-radius:50%/120px;background:#060608;box-shadow:0 -1.5px 0 rgba(242,167,59,.75)}
+body{width:1200px;height:630px;overflow:hidden;position:relative;font-family:Plex;color:#E9D8A6;
+background:radial-gradient(circle at 84% 24%,rgba(238,155,0,.5),rgba(187,62,3,.22) 18%,rgba(174,32,18,.08) 34%,transparent 48%),linear-gradient(180deg,#001219 0%,#001219 46%,#003A4A 72%,#005F73 88%,#0A9396 100%)}
+.ground{position:absolute;left:-80px;right:-80px;top:520px;height:400px;border-radius:50%/120px;background:linear-gradient(180deg,#003646,#001219 40%);box-shadow:0 -1.5px 0 rgba(238,155,0,.85)}
 .logo{position:absolute;left:84px;top:118px;height:112px}
 h1{position:absolute;left:92px;top:262px;margin:0;font-weight:400;font-size:44px;line-height:1.22;letter-spacing:-.01em;max-width:840px}
-p{position:absolute;left:92px;top:398px;margin:0;font-size:24px;color:#B9B4AA;letter-spacing:.01em}
+p{position:absolute;left:92px;top:398px;margin:0;font-size:24px;color:#94D2BD;letter-spacing:.01em}
 .family{position:absolute;right:84px;top:446px;display:flex;gap:16px}
 .family img{width:56px;height:56px}
 </style>
