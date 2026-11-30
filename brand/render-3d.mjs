@@ -53,6 +53,15 @@ try {
   }
   // The organisation's avatar: the KARNA Labs K filling its square.
   shoot('p=labs&square', 'labs/avatar-3d-500.png', 500)
+  // Small copies for web pages, scaled down from the 512-pixel icons. Chrome
+  // cannot open a window that small, so the system's image tool does it
+  // where there is one (sips on macOS).
+  if (process.platform === 'darwin') {
+    for (const product of PRODUCTS) {
+      execFileSync('sips', ['-Z', '256', path.join(ROOT, `${product}/icon-3d-512.png`), '--out', path.join(ROOT, `${product}/icon-3d-256.png`)], { stdio: 'ignore' })
+      console.log(`${product}/icon-3d-256.png`)
+    }
+  }
 } finally {
   server.kill()
 }
