@@ -43,8 +43,10 @@ Everything below runs in QEMU, on an Apple Silicon Mac or a Linux host.
 - The project's own init, a service bus that checks a permission on every
   call, and system services written in Rust.
 - Apps written in Flutter, each confined as its own Linux user with its own
-  view of the files, processes and network, and a system-call filter.
-- Signed app packages, installed, updated and removed on a running device.
+  view of the files, processes and network, a system-call filter, and
+  limits on its memory and processor time.
+- Signed app packages, installed, updated and removed on a running device,
+  and installed from the Downloads folder in the Apps app.
 - An on-device assistant that carries out commands in all 23 languages.
 - The interface in 23 languages, with a keyboard for each of their 15
   scripts. Only English and Kannada have been reviewed; the other 21 are
@@ -61,7 +63,8 @@ Everything below runs in QEMU, on an Apple Silicon Mac or a Linux host.
   screens by day and night in any language, one-step build and run in the
   emulator, and a device panel with logs and a bus inspector.
 - An SDK reference, sample apps, ready-built emulator images, and
-  continuous integration on every repository.
+  continuous integration on every repository (`core` and `website` have
+  it).
 
 **Later: a phone and a store.** A reference phone with good mainline Linux
 support, calls and messages, a camera, an app store, signed system updates

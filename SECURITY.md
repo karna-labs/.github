@@ -114,9 +114,10 @@ welcome as ordinary issues.
   is worked out from the device's clock; a PIN file that cannot be read is
   set aside and the device starts with no PIN; the lock is drawn by the
   home screen.
-- **No limits on memory, processor time or disk space.** An app can use all
-  memory and can fill the data partition. Nothing limits how much shared
-  storage is used either.
+- **No limit on disk space.** An app can fill the data partition, and
+  nothing limits how much shared storage is used. Memory and processor time
+  are limited: 512 MiB and two processors' worth for an app, 768 MiB for the
+  home screen.
 - **The system-call filter lists what is refused, not what is allowed.**
   Every other call reaches the kernel, and a refused call is not recorded.
 - **An app holding `network`** is on the device's network with no further
@@ -126,8 +127,7 @@ welcome as ordinary issues.
 - **What every app can see by design**: the read-only system image, general
   facts about the device in `/proc` and `/sys`, and the list of installed
   apps (`in.karna.apps list`).
-- **Packages**: an older package can replace a newer install; any trusted
-  key can sign an update to any app; a development image trusts the
+- **Packages**: any trusted key can sign an update to any app; a development image trusts the
   developer key of the machine that built it.
 - **Permissions are approved after installing**, in the Apps app. An app is
   not yet asked at the moment it first needs one. `files.read` and
